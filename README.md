@@ -1,48 +1,38 @@
 # Masphor Recorder
 
-**Recording and streaming for Windows, built with Rust by maspoc.**
-
-A streamlined capture workspace designed for creators who want control over their recording sources, audio, stream framing and appearance.
+**Record and stream on Windows.** Keep your mic, game and other apps together in playback, with a separate track for each source when you edit.
 
 ## Download
 
-| Latest release | Platform |
-| --- | --- |
-| **1.0.3** | Windows x64 |
+**[Download Masphor Recorder 1.0.6 for Windows x64](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases/download/v1.0.6/Masphor-Recorder-1.0.6-Windows-Installer.exe)**
 
-**[Download Masphor Recorder 1.0.3 (.exe)](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases/download/v1.0.3/Masphor-Recorder-1.0.3-Windows-Installer.exe)**
+[Release notes, notices and checksums](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases/tag/v1.0.6) · [All releases](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases)
 
-[Release notes and notices](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases/tag/v1.0.3) · [All releases](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases)
+## Updating from 1.0.5 or earlier
 
-## Features
+Finish your recording, close Recorder and run the installer once. Older versions check a discontinued site. Starting with 1.0.6, **Settings → General → Update & Restart** checks the signed GitHub feed when you click it.
 
-- Game, Window and Display sources in Streaming, with a preview before capture.
-- Local MP4 recording at 480p, 720p or 1080p, 30 FPS, through Record only.
-- YouTube and Twitch streaming with adjustable source framing and audio controls.
-- Custom appearance, accents and themed Windows title bar where supported.
-- Recovery of playable partial recordings when available, plus optional microphone noise cleanup for saved tracks.
+The standalone installer is unsigned. Windows may display an unknown publisher warning. Compare its SHA-256 checksum before running it.
 
-## What's new in 1.0.3
+`82ea95769b11defaeb292aeba4e7d5433c96e505ff0f42017227fc725a8586b5`
 
-- **Record only:** save an MP4 without a stream key.
-- **Safer source selection:** Display starts muted and Recorder stops on source loss instead of selecting another window.
-- **Improved appearance:** the title bar and status indicator follow the app state.
-- **Recording recovery:** save available footage separately after an interrupted capture.
+## Audio in Capture
 
-## Installation
+1. Enable the sounds you want in **Capture**. Choose up to three extra apps in **Settings → Audio**. If you use desktop audio, it may already include your game and the other apps.
+2. Stop recording and wait for mixing to finish. With several inputs, **Full mix** is the first audio track. Play or share that one video. **Copy to MP4** preserves the mix and individual audio tracks.
+3. For separate control in a multitrack editor, mute **Full mix** while using the individual tracks. The original mic stays in the file even when you reduce noise in the playback mix.
 
-1. Close Masphor Recorder if it is running.
-2. Download the Windows installer above and run it. This is a manual update.
-3. Choose your capture source and review its preview and audio before recording or streaming.
+Keep free space for a temporary copy while saving. If the mix cannot be completed, the original recording remains. Older recordings stay unchanged.
 
-The installer is unsigned. Windows may show an unknown publisher warning. Verify the SHA-256 checksum against the release before running it:
+## Streaming and local MP4 recording
 
-`12987ebdf040887e7c8ea9deee7ee3d1ca03d470e8513169d96d55f2fbfd6de3`
-
-Use borderless mode if exclusive fullscreen capture is blocked. For frequently resized windows, use Streaming → Record only. See the release notes for current limitations and third-party notices.
+- Select a game, window or display. For local-only recording, leave all streaming platforms unchecked. Wide and Vertical are independent and both start checked.
+- Stream to YouTube, Twitch or TikTok together or individually. TikTok requires a compatible RTMPS server and stream key. Check the preview and confirm each destination before going live.
+- Streaming saves selected source audio or silence. Use standard Capture for your microphone and multiple app tracks. Replay uses captured-app audio only.
+- Display starts muted. System audio can include notifications. Use borderless mode if an exclusive fullscreen game blocks capture.
 
 ## Support
 
 [Report a bug](https://github.com/mmaspoc/Masphor-Recorder-Downloads/issues) · [maspoc on GitHub](https://github.com/mmaspoc)
 
-This is the official downloads and notices repository. Masphor Recorder's application source remains private. Matching source archives for the separate encoder tools are provided with the release.
+This repository hosts public Windows downloads and the signed update feed. Recorder’s editable project stays private. The matching source archives cover the separately licensed media tools.
