@@ -4,17 +4,24 @@
 
 ## Download
 
-**[Download Masphor Recorder 1.0.6 for Windows x64](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases/download/v1.0.6/Masphor-Recorder-1.0.6-Windows-Installer.exe)**
+**[Download Masphor Recorder 1.0.7 for Windows x64](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases/download/v1.0.7/Masphor-Recorder-1.0.7-Windows-Installer.exe)**
 
-[Release notes, notices and checksums](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases/tag/v1.0.6) · [All releases](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases)
+[Release notes, notices and checksums](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases/tag/v1.0.7) · [All releases](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases)
 
-## Updating from 1.0.5 or earlier
+## What's new in 1.0.7
 
-Finish your recording, close Recorder and run the installer once. Older versions check a discontinued site. Starting with 1.0.6, **Settings → General → Update & Restart** checks the signed GitHub feed when you click it.
+In Streaming, the yellow Windows outline now stays off when Windows permits borderless capture. This applies to previews, live streams and **Record on this PC** for games, windows and displays. Recorder checks again when it reopens the source. No setup is needed.
+
+Recorder keeps its recording and live status visible. Windows may show the outline if it requires one or if another app requests one for the same source. Standard Capture and Replay keep their existing behavior.
+
+## Updating
+
+- **On 1.0.6** finish recording and select **Settings → General → Update & Restart**. Recorder checks for the signed update when you click the button.
+- **On 1.0.5 or earlier** close Recorder and run the installer once. Those versions check a discontinued site.
 
 The standalone installer is unsigned. Windows may display an unknown publisher warning. Compare its SHA-256 checksum before running it.
 
-`82ea95769b11defaeb292aeba4e7d5433c96e505ff0f42017227fc725a8586b5`
+`6bab44c2e230a48abbb965fe1649166c03ccd169a4eba1636a45589a64202531`
 
 ## Audio in Capture
 
