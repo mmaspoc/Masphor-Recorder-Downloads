@@ -4,24 +4,26 @@
 
 ## Download
 
-**[Download Masphor Recorder 1.0.7 for Windows x64](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases/download/v1.0.7/Masphor-Recorder-1.0.7-Windows-Installer.exe)**
+**[Download Masphor Recorder 1.0.8 for Windows x64](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases/download/v1.0.8/Masphor-Recorder-1.0.8-Windows-Installer.exe)**
 
-[Release notes, notices and checksums](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases/tag/v1.0.7) · [All releases](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases)
+[Release notes, notices and checksums](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases/tag/v1.0.8) · [All releases](https://github.com/mmaspoc/Masphor-Recorder-Downloads/releases)
 
-## What's new in 1.0.7
+## What's new in 1.0.8
 
-In Streaming, the yellow Windows outline now stays off when Windows permits borderless capture. This applies to previews, live streams and **Record on this PC** for games, windows and displays. Recorder checks again when it reopens the source. No setup is needed.
+**Display recording** now asks for confirmation and shows the selected audio inputs. You can switch sources after cancelling or stopping.
 
-Recorder keeps its recording and live status visible. Windows may show the outline if it requires one or if another app requests one for the same source. Standard Capture and Replay keep their existing behavior.
+**Capture and Replay** now request borderless recording when Windows already allows it. The recording indicator stays visible. Windows may require the outline if access is restricted or another app requests a border.
+
+**Replay** keeps recent frames and window audio in memory. Save a 10, 20 or 30 second clip without ending the session.
 
 ## Updating
 
-- **On 1.0.6** finish recording and select **Settings → General → Update & Restart**. Recorder checks for the signed update when you click the button.
-- **On 1.0.5 or earlier** close Recorder and run the installer once. Those versions check a discontinued site.
+- **On 1.0.6 or 1.0.7** finish recording and select **Settings → General → Update & Restart**.
+- **On 1.0.5 or earlier** close Recorder and run the installer once. Those versions check an older update address.
 
 The standalone installer is unsigned. Windows may display an unknown publisher warning. Compare its SHA-256 checksum before running it.
 
-`6bab44c2e230a48abbb965fe1649166c03ccd169a4eba1636a45589a64202531`
+`6ca0a7df1d31dd0ed3aa0c51bc43d7d1fcae5a9e8d14437cb3019866e96abe9d`
 
 ## Audio in Capture
 
