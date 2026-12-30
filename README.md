@@ -42,6 +42,6 @@ Keep free space for a temporary copy while saving. If the mix cannot be complete
 
 ## Support
 
-[Report a bug](https://github.com/mmaspoc/Masphor-Recorder-Downloads/issues) · [maspoc on GitHub](https://github.com/mmaspoc)
+[Report a bug](https://github.com/mmaspoc/Masphor-Recorder-Downloads/issues) · [maspoc on GitHub](https://github.com/mmaspoc) · [Official website](https://maspoc.netlify.app/)
 
 This repository hosts public Windows downloads and the signed update feed. Recorder’s editable project stays private. The matching source archives cover the separately licensed media tools.
